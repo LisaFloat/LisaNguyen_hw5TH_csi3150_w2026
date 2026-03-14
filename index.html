@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Used Car Dealership</title>
+  <link rel="stylesheet" href="css/main.css" />
+
+  <!-- Assignment hint says to link both JS files in HTML -->
+  <script src="js/usedCars.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Used Car Dealership</h1>
+    <p>Browse our inventory and filter by your preferences.</p>
+  </header>
+
+  <main class="page-layout">
+    <section class="filters-panel">
+      <h2>Filter Cars</h2>
+
+      <form id="filterForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="minYear">Min Year</label>
+            <input type="number" id="minYear" name="minYear" placeholder="e.g. 2015" />
+          </div>
+
+          <div class="form-group">
+            <label for="maxYear">Max Year</label>
+            <input type="number" id="maxYear" name="maxYear" placeholder="e.g. 2020" />
+          </div>
+
+          <div class="form-group">
+            <label for="maxMileage">Max Mileage</label>
+            <input type="number" id="maxMileage" name="maxMileage" placeholder="e.g. 30000" />
+          </div>
+
+          <div class="form-group">
+            <label for="minPrice">Min Price</label>
+            <input type="number" id="minPrice" name="minPrice" placeholder="e.g. 10000" />
+          </div>
+
+          <div class="form-group">
+            <label for="maxPrice">Max Price</label>
+            <input type="number" id="maxPrice" name="maxPrice" placeholder="e.g. 25000" />
+          </div>
+        </div>
+
+        <div class="checkbox-section">
+          <h3>Make</h3>
+          <div id="makeOptions" class="checkbox-grid"></div>
+        </div>
+
+        <div class="checkbox-section">
+          <h3>Color</h3>
+          <div id="colorOptions" class="checkbox-grid"></div>
+        </div>
+
+        <div class="button-row">
+          <button type="submit">Apply Filters</button>
+          <button type="button" id="resetBtn" class="secondary-btn">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="results-panel">
+      <div class="results-header">
+        <h2>Available Cars</h2>
+        <p id="resultsCount"></p>
+      </div>
+
+      <p id="noResultsMessage" class="no-results"></p>
+
+      <section id="carContainer" class="car-grid" aria-live="polite"></section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Used Car Dealership</p>
+  </footer>
+</body>
+</html>
